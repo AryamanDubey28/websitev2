@@ -18,7 +18,7 @@ const variantClasses: Record<ButtonVariant, string> = {
   ghost: "text-white focus-visible:outline-white/40",
 };
 
-const backgroundByVariant: Record<ButtonVariant, JSX.Element> = {
+const backgroundByVariant: Record<ButtonVariant, React.ReactElement> = {
   primary: (
     <>
       <span
